@@ -1,0 +1,232 @@
+/*////////////////////////////////////////////////////////////////////////
+Table of Contents:
+    1. Global Styles
+    2. Typografie
+    3. Areas
+        3.1 Header
+        3.2 Testimonial
+        3.3 Support
+        3.4 Faq
+        3.5 Footer
+////////////////////////////////////////////////////////////////////////*/
+
+/*
+Kleuren:
+grijs: #899CA0
+donkergroen: #1C2B32
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+
+/*////////////////////////
+    1. Global Styles
+////////////////////////*/
+
+/* CSS reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/*////////////////////////
+    2. Typography
+////////////////////////*/
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+h2 {
+    font-size: 32px;
+    color: #1C2B32;
+    margin-bottom: 30px;
+}
+
+p {
+    color: #899CA0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+a {
+    color: #899CA0;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+
+/*////////////////////////
+    3. Areas
+////////////////////////*/
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+
+/*///////////// 3.1 Header /////////////*/
+header {
+    background-image: url("../assets/mountains.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+    color: white;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 100px 20px;
+}
+
+.header-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.header-content p {
+    max-width: 600px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+}
+
+form input {
+    padding: 20px;
+    width: 350px;
+    border: none;
+    font-size: 16px;
+
+    border-radius: 8px 0 0 8px;
+}
+
+form button {
+    padding: 20px 30px;
+    border: none;
+    background-color: #1C2B32;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+
+    border-radius: 0 8px 8px 0;
+
+    margin-left: -1px;
+}
+
+
+/*///////////// 3.2 Testimonial /////////////*/
+.testimonial-card {
+    position: relative;
+    background-color: white;
+    box-shadow: 0 10px 30px rgba(28, 43, 50, 0.12);
+    padding: 40px 40px 40px 90px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.testimonial-card p {
+    margin-bottom: 25px;
+}
+
+.quote-icon {
+    position: absolute;
+    top: 35px;
+    left: 35px;
+    width: 32px;
+}
+
+.testimonial-author img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    vertical-align: middle;
+    object-fit: cover;
+}
+
+.testimonial-author span {
+    display: inline-block;
+    margin-left: 12px;
+    vertical-align: middle;
+    color: #1C2B32;
+    font-weight: 600;
+}
+
+
+/*///////////// 3.3 Support /////////////*/
+.support-section {
+    margin: 80px 0;
+}
+
+.support-section img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.support-section button {
+    background-color: #1C2B32;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 16px 28px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+    max-width: 100%;
+    white-space: normal;
+}
+
+.support-section button:hover {
+    background-color: #899CA0;
+}
+
+
+/*///////////// 3.4 Faq /////////////*/
+.faq-section {
+    margin: 80px 0;
+}
+
+.faq-section details {
+    border-bottom: 1px solid #899CA0;
+    padding: 20px 0;
+}
+
+.faq-section summary {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1C2B32;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-section summary:hover {
+    color: #899CA0;
+}
+
+.faq-section details p {
+    margin-top: 15px;
+}
+
+
+/*///////////// 3.5 Footer /////////////*/
+footer {
+    background-color: #1C2B32;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer p {
+    color: white;
+    margin: 0;
+}
